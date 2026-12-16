@@ -74,3 +74,24 @@
 /* Conditional unlock notices */
 .unlock-group{margin:18px 0}.unlock-item{display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);padding:12px 14px;margin:8px 0;background:#191e19}.unlock-notice #unlock-title{font-family:var(--batang)}.unlock-item strong{font:17px var(--batang)}.unlock-item small{color:var(--muted)}
 .settings-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:24px}.danger-btn{border:1px solid #9b554d;background:#542d29;color:#f0c8bf;padding:10px 15px;border-radius:2px}.danger-btn:hover{background:#6b3933;border-color:#cf8b76}.hero-title{white-space:nowrap;font-size:clamp(24px,4vw,50px);font-family: var(--bigtext), sans-serif;letter-spacing:.02em}
+
+/* Fixed phone menu for episode navigation */
+.phone-launcher{position:fixed;right:24px;bottom:24px;z-index:26;width:76px;height:76px;padding:0;border:0;background:transparent;filter:drop-shadow(0 4px 10px #0009)}
+.phone-launcher img{display:block;width:100%;height:100%;object-fit:contain}
+.phone-menu-scrim{position:fixed;inset:0;z-index:25;background:#090b09a8;display:flex;align-items:flex-end;justify-content:flex-end;padding:24px 24px 112px}
+.phone-menu{width:min(390px,calc(100vw - 32px));padding:22px;background:var(--panel);border:1px solid var(--line);box-shadow:0 18px 55px #000b}
+.phone-menu h2{font:24px var(--batang);margin:0 0 16px}
+.phone-app-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.phone-app{min-height:96px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#191e19;border:1px solid var(--line);font-size:12px}
+.phone-app:hover{border-color:var(--gold);color:var(--gold)}
+.phone-app-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:#d9b97818;font-size:23px}
+@media(max-width:760px){
+  .topbar{height:auto;min-height:62px;padding:8px 14px;gap:8px}
+  .brand{font-size:15px;letter-spacing:.04em;white-space:nowrap}
+  .top-right{gap:8px;font-size:10px;flex-wrap:wrap;justify-content:flex-end}
+  .player-name{max-width:76px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .phone-launcher{right:16px;bottom:16px;width:64px;height:64px}
+  .phone-menu-scrim{padding:16px 16px 92px}
+  .phone-menu{padding:17px}
+  .phone-app{min-height:84px;font-size:11px}
+}
