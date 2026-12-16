@@ -95,3 +95,5 @@
   .phone-menu{padding:17px}
   .phone-app{min-height:84px;font-size:11px}
 }
+
+.investigation-heading{align-items:center;gap:18px}.investigation-heading>div{min-width:0}.investigation-heading .primary-btn{flex:none}@media(max-width:760px){.section-head.investigation-heading{flex-direction:row;align-items:center;gap:8px}.investigation-heading h2{font-size:clamp(23px,6vw,32px);line-height:1.3}.investigation-heading .primary-btn{padding:8px 10px;font-size:12px;white-space:nowrap}}
