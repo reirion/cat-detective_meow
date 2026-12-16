@@ -3,12 +3,13 @@ import { episode2 } from '../episodes/episode-02.js?v=3';
 import { episode3 } from '../episodes/episode-03.js?v=4';
 import { episode4 } from '../episodes/episode-04.js?v=2';
 import { episode5 } from '../episodes/episode-05.js?v=1';
+import { episode6 } from '../episodes/episode-06.js?v=1';
 import { setMusic, playEffect } from './audio.js';
 import { combineClues } from './combinations.js';
 import { captureUnlockStates, currentlyUnlockedUnacknowledged, newlyUnlocked } from './unlock-notifications.js';
 
 const GAME_TITLE = '고양이 탐정: 수상한 오후';
-const EPISODES = [episode1, episode2, episode3, episode4];
+const EPISODES = [episode1, episode2, episode3, episode4, episode5, episode6];
 const STORAGE_KEY = 'cat-detective.save.v2';
 const app = document.querySelector('#app');
 const defaultSettings = () => ({ music:true, sfx:true, musicVolume:35, sfxVolume:55 });
